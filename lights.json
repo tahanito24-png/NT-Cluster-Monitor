@@ -1,0 +1,280 @@
+{
+  "lights": {
+    "full_c": {
+      "label": "Low C: space",
+      "pos": [
+        385,
+        72
+      ],
+      "states": [
+        {
+          "sprite": "Full_C_Drive.png",
+          "when": {
+            "key": "c_used",
+            "gte": 90
+          }
+        }
+      ]
+    },
+    "pagination": {
+      "label": "Low memory",
+      "pos": [
+        413,
+        72
+      ],
+      "states": [
+        {
+          "sprite": "Pagination_ON.png",
+          "when": {
+            "key": "mem_available_mb",
+            "lte": 1024,
+            "margin": 100
+          },
+          "secs": 5
+        }
+      ]
+    },
+    "ping": {
+      "label": "High ping",
+      "pos": [
+        393,
+        89
+      ],
+      "states": [
+        {
+          "sprite": "High_Ping.png",
+          "secs": 5,
+          "when": {
+            "any": [
+              {
+                "key": "ping_ms",
+                "gte": 100,
+                "margin": 15
+              },
+              {
+                "key": "ping_fail",
+                "is": true
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "gpu_load": {
+      "label": "GPU load",
+      "pos": [
+        421,
+        89
+      ],
+      "states": [
+        {
+          "sprite": "High_Gpu_Load_Green.png",
+          "when": {
+            "key": "gpu",
+            "gte": 95
+          },
+          "secs": 5
+        },
+        {
+          "sprite": "High_GPU_Load_Red.png",
+          "when": {
+            "key": "gpu",
+            "gte": 99
+          },
+          "secs": 30
+        }
+      ]
+    },
+    "cpu_load": {
+      "label": "CPU load",
+      "pos": [
+        56,
+        89
+      ],
+      "states": [
+        {
+          "sprite": "High_Cpu_Load_Green.png",
+          "when": {
+            "key": "cpu",
+            "gte": 85
+          },
+          "secs": 3
+        },
+        {
+          "sprite": "High_Cpu_Load_Red.png",
+          "when": {
+            "key": "cpu",
+            "gte": 95
+          },
+          "secs": 10,
+          "critical": true
+        }
+      ]
+    },
+    "throttling": {
+      "label": "Throttling",
+      "pos": [
+        31,
+        89
+      ],
+      "states": [
+        {
+          "sprite": "Throttling.png",
+          "secs": 2,
+          "critical": true,
+          "when": {
+            "any": [
+              {
+                "key": "gpu_throttle",
+                "is": true
+              },
+              {
+                "key": "cpu_temp",
+                "gte": 95
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "ram_fill": {
+      "label": "RAM full",
+      "pos": [
+        206,
+        30
+      ],
+      "states": [
+        {
+          "sprite": "RAM_Fill.png",
+          "when": {
+            "key": "ram",
+            "gte": 85
+          },
+          "secs": 3
+        }
+      ]
+    },
+    "storage": {
+      "label": "Storage full",
+      "pos": [
+        227,
+        30
+      ],
+      "states": [
+        {
+          "sprite": "Storage_Use_Full.png",
+          "when": {
+            "key": "storage_used",
+            "gte": 90
+          }
+        }
+      ]
+    },
+    "low_vlt": {
+      "label": "Low 12V",
+      "pos": [
+        253,
+        30
+      ],
+      "states": [
+        {
+          "sprite": "Low_VLT.png",
+          "when": {
+            "key": "v12",
+            "lte": 11.4,
+            "margin": 0.1
+          },
+          "secs": 3
+        }
+      ]
+    },
+    "undervolt": {
+      "label": "Undervolt applied",
+      "pos": [
+        58,
+        72
+      ],
+      "states": [
+        {
+          "sprite": "Undervolt.png",
+          "when": {
+            "key": "undervolt",
+            "is": true
+          },
+          "secs": 2
+        }
+      ]
+    },
+    "stop": {
+      "label": "STOP",
+      "pos": [
+        210,
+        100
+      ],
+      "states": [
+        {
+          "sprite": "STOP.png",
+          "when": {
+            "any": [
+              {
+                "critical": true
+              },
+              {
+                "key": "cpu_temp",
+                "gte": 95
+              },
+              {
+                "key": "gtemp",
+                "gte": 90
+              },
+              {
+                "key": "ram",
+                "gte": 97
+              },
+              {
+                "key": "c_used",
+                "gte": 98
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "blinker_left": {
+      "label": "Left blinker",
+      "pos": [
+        196,
+        33
+      ],
+      "states": [
+        {
+          "sprite": "Left_Arrow.png",
+          "when": {
+            "key": "blinker",
+            "is": "left"
+          },
+          "secs": 0,
+          "blink": true
+        }
+      ]
+    },
+    "blinker_right": {
+      "label": "Right blinker",
+      "pos": [
+        274,
+        33
+      ],
+      "states": [
+        {
+          "sprite": "Right_Arrow.png",
+          "when": {
+            "key": "blinker",
+            "is": "right"
+          },
+          "secs": 0,
+          "blink": true
+        }
+      ]
+    }
+  }
+}
