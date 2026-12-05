@@ -150,7 +150,7 @@ pyinstaller cluster_monitor.spec
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+See [LICENSE](LICENSE).
 
 ---
 
