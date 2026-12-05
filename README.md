@@ -2,7 +2,7 @@
 
 A floating Peugeot 306 GTi instrument cluster overlay for PC system monitoring.
 
-![Preview](https://img.shields.io/badge/Windows-10%2F11-blue) ![Python](https://img.shields.io/badge/Python-3.10%2B-green) ![License](https://img.shields.io/badge/License-MIT-yellow)
+![Preview](https://img.shields.io/badge/Windows-10%2F11-blue) ![Python](https://img.shields.io/badge/Python-3.10%2B-green) ![License](https://img.shields.io/badge/License-Custom-yellow)
 
 ---
 
@@ -16,7 +16,7 @@ A floating Peugeot 306 GTi instrument cluster overlay for PC system monitoring.
 | **VRAM** (small needle) | NVML / LHM | 0–100% |
 | **GPU temp** (tiny needle) | NVML / LHM | 35–95°C |
 | **CPU temp** (LCD) | LibreHardwareMonitor | — |
-| **FPS / Frametime** (LCD) | RTSS (RivaTuner) | — |
+| **FPS / Frametime** (Central LCD) | RTSS (RivaTuner) | — |
 | **Lifetime odometer** (lower LCD) | Uptime | Hours running |
 
 ### Warning Lights (14 total)
@@ -156,6 +156,6 @@ MIT — see [LICENSE](LICENSE).
 
 ## Credits
 
-- **Art & concept:** 306 GTi cluster recreation
+- **Art & concept:** TahaNT cluster recreation
 - **Libraries:** PySide6, psutil, nvidia-ml-py, Pillow
 - **Data sources:** LibreHardwareMonitor, RTSS, MSI Afterburner
