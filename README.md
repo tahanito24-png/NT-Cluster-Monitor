@@ -164,6 +164,6 @@ See [LICENSE](LICENSE).
 
 ## Important
 
-- The ico files can be not exactly as the same as the output name; check if so, and upscale/downscale if needed.
+- The ico files can be not exactly as the resolution same as the output resolution in the name; check if so, and upscale/downscale if needed.
 - The program bare files are not all open source. Please check the [LICENSE](LICENSE) for detailed informations.
 - Please contact us in the following address: **tahanito24@gmail.com** for any found problems or bugs, that will help us improve and continue developing. Or, send us a feedback directly from the repo page.
