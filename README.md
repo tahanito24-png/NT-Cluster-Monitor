@@ -1,6 +1,6 @@
-# 306 GTi Cluster Monitor
+# NT Cluster Monitor
 
-A floating Peugeot 306 GTi instrument cluster overlay for PC system monitoring.
+A floating instrument cluster overlay for PC system monitoring. (Now is based on the 306 GTI, other themes will be added in future updates.)
 
 ![Preview](https://img.shields.io/badge/Windows-10%2F11-blue) ![Python](https://img.shields.io/badge/Python-3.10%2B-green) ![License](https://img.shields.io/badge/License-Custom-yellow)
 
